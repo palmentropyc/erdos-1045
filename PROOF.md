@@ -11,7 +11,11 @@ maximum M(n) of Δ, and is it attained by the regular n-gon?
 This is a finite case, not the whole problem. The proof is computer-assisted: Sections 1–2 are by hand, Section 3 is by hand plus an
 interval computation, Section 4 is an exhaustive interval branch and bound.
 
-**Known before.** n ≤ 5 is proved in Cambie–Decadt–Dong–Hu–Tang, arXiv:2603.07088 ([CDDHT]). They found the n = 6 value and the regular
+**Priority (added 27 December 2026).** The theorem is not new. D. Z. Liu, "Exact values and uniqueness for the Erdős–Herzog–Piranian distance product at n = 6, 7, 8 and 9", [doi:10.5281/zenodo.23288140](https://doi.org/10.5281/zenodo.23288140) (10 October 2026), proves it and more;
+E. Efe, [doi:10.5281/zenodo.23730135](https://doi.org/10.5281/zenodo.23730135) (October 2026), proves that the regular n-gon is the unique maximiser for odd n ≤ 15; J. Radoff, [doi:10.5281/zenodo.24693811](https://doi.org/10.5281/zenodo.24693811) (November 2026), gives another proof for n = 7. We found these records only after writing this text and have read only their abstracts.
+What follows is an independent proof by a route similar to Liu's.
+
+**Other earlier work.** n ≤ 5 is proved in Cambie–Decadt–Dong–Hu–Tang, arXiv:2603.07088 ([CDDHT]). They found the n = 6 value and the regular
 heptagon numerically and say they cannot rule out further local maxima. A post of 13 Aug 2026 in the erdosproblems.com thread
 (user mzn) announces the bracket 1.310854… ≤ M(6)/6^6 ≤ 1.441937. B. Hu's Lean project (github.com/Rogerhu12/Erdos1045) treats odd
 n ≥ 2^100000000 and even n ≥ 2^(10^120). The even-n configuration for n = 6 is due to Q. Tang. The connectedness lemma and the
