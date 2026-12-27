@@ -1,0 +1,39 @@
+### n=6, threshold 1.0001 x maximum, whole domain
+interval re-verification failures: 0
+n=6 words=16 factor=1.0001 boxes=66824 undecided=0 -> ALL EXCLUDED: Delta < factor*target
+### n=6, threshold = maximum, outside cubes of radius 1e-4
+skipped boxes inside |alpha-pi/n|<=0.0001: 210
+interval re-verification failures: 0
+n=6 words=16 factor=1 boxes=80260 undecided=0 -> ALL EXCLUDED: Delta < factor*target
+### n=7, threshold 1.0001 x maximum, whole domain
+interval re-verification failures: 0
+n=7 words=32 factor=1.0001 boxes=1367244 undecided=0 -> ALL EXCLUDED: Delta < factor*target
+### n=7, threshold = maximum, outside cubes of radius 1e-4
+skipped boxes inside |alpha-pi/n|<=0.0001: 1020
+interval re-verification failures: 0
+n=7 words=32 factor=1 boxes=1483208 undecided=0 -> ALL EXCLUDED: Delta < factor*target
+### local certificate, radius 1.01e-4
+BTTB active free constraints [(np.int64(0), np.int64(-1), np.int64(0), np.int64(1), np.int64(0))] exact value identity: True
+ grad f parallel to grad(d^2) exactly: True
+ lambda in [0.15849364905389033830906920731169643, 0.15849364905389033830906920731181969]
+ eig Hess L at alpha*: [-56.35721176 -15.60688986 -14.37032127  -5.78993276]
+ mu 0.25 slack max on cube 0.0013994154 need lambda-mu*smax>=0: True
+ rho 0.000101 cells 1 NEGATIVE DEFINITE on cube min pivot 4.580188511352792
+TBBT active free constraints [(np.int64(0), np.int64(1), np.int64(0), np.int64(-1), np.int64(0))] exact value identity: True
+ grad f parallel to grad(d^2) exactly: True
+ lambda in [0.15849364905389033830906920731169643, 0.15849364905389033830906920731181969]
+ eig Hess L at alpha*: [-56.35721176 -15.60688986 -14.37032127  -5.78993276]
+ mu 0.25 slack max on cube 0.0013994154 need lambda-mu*smax>=0: True
+ rho 0.000101 cells 1 NEGATIVE DEFINITE on cube min pivot 4.580188511352792
+BTBTB active free constraints [(np.int64(1), np.int64(-1), np.int64(1), np.int64(-1), np.int64(1), np.int64(-1))] exact value identity: True
+ grad f parallel to grad(d^2) exactly: True
+ lambda in [0.75, 0.75]
+ eig Hess L at alpha*: [-50.55447633 -28.65966755 -20.70679182 -12.10483459 -10.3972151 ]
+ mu 0.25 slack max on cube 0.023357181 need lambda-mu*smax>=0: True
+ rho 0.000101 cells 1 NEGATIVE DEFINITE on cube min pivot 3.869733218844302
+TBTBT active free constraints [(np.int64(-1), np.int64(1), np.int64(-1), np.int64(1), np.int64(-1), np.int64(1))] exact value identity: True
+ grad f parallel to grad(d^2) exactly: True
+ lambda in [0.75, 0.75]
+ eig Hess L at alpha*: [-50.55447633 -28.65966755 -20.70679182 -12.10483459 -10.3972151 ]
+ mu 0.25 slack max on cube 0.023357181 need lambda-mu*smax>=0: True
+ rho 0.000101 cells 1 NEGATIVE DEFINITE on cube min pivot 3.869733218844302

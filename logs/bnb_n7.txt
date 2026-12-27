@@ -1,0 +1,10 @@
+n=7 word=BBBBB T=2392440.2179999999 N=[1,0] boxes=16713 infeasible=4527 product=3830 gradient=0 lagrange=0 inN=0 split=8356 UNRESOLVED=0 PROVED
+n=7 word=BBBBT T=2392440.2179999999 N=[1,0] boxes=161309 infeasible=41591 product=38714 gradient=0 lagrange=350 inN=0 split=80654 UNRESOLVED=0 PROVED
+n=7 word=BBBTB T=2392440.2179999999 N=[1,0] boxes=1191147 infeasible=285612 product=305111 gradient=0 lagrange=4851 inN=0 split=595573 UNRESOLVED=0 PROVED
+n=7 word=BBBTT T=2392440.2179999999 N=[1,0] boxes=880133 infeasible=198744 product=240852 gradient=0 lagrange=471 inN=0 split=440066 UNRESOLVED=0 PROVED
+n=7 word=BBTBB T=2392440.2179999999 N=[1,0] boxes=5454273 infeasible=1393343 product=1307780 gradient=103 lagrange=25911 inN=0 split=2727136 UNRESOLVED=0 PROVED
+n=7 word=BBTBT T=2392440.2179999999 N=[1,0] boxes=13843003 infeasible=4232544 product=2683208 gradient=50 lagrange=5700 inN=0 split=6921501 UNRESOLVED=0 PROVED
+n=7 word=BBTTB T=2392440.2179999999 N=[1,0] boxes=5354759 infeasible=926044 product=1613070 gradient=94698 lagrange=43568 inN=0 split=2677379 UNRESOLVED=0 PROVED
+n=7 word=BTBBT T=2392440.2179999999 N=[1,0] boxes=21351675 infeasible=5264832 product=5248579 gradient=99981 lagrange=62446 inN=0 split=10675837 UNRESOLVED=0 PROVED
+n=7 word=BTBTB T=2392440.2179999999 N=[449064,449716] boxes=81243859 infeasible=15066539 product=16188174 gradient=3745695 lagrange=5594965 inN=26557 split=40621929 UNRESOLVED=0 PROVED
+n=7 word=BTTTB T=2392440.2179999999 N=[1,0] boxes=4004725 infeasible=513182 product=1474366 gradient=4942 lagrange=9873 inN=0 split=2002362 UNRESOLVED=0 PROVED

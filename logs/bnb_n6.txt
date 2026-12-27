@@ -1,0 +1,6 @@
+n=6 word=BBBB T=61159.218699999998 N=[1,0] boxes=2553 infeasible=621 product=647 gradient=0 lagrange=9 inN=0 split=1276 UNRESOLVED=0 PROVED
+n=6 word=BBBT T=61159.218699999998 N=[1,0] boxes=24959 infeasible=4927 product=6923 gradient=0 lagrange=630 inN=0 split=12479 UNRESOLVED=0 PROVED
+n=6 word=BBTB T=61159.218699999998 N=[1,0] boxes=173595 infeasible=29311 product=43580 gradient=4429 lagrange=9478 inN=0 split=86797 UNRESOLVED=0 PROVED
+n=6 word=BBTT T=61159.218699999998 N=[1,0] boxes=78383 infeasible=9798 product=29291 gradient=65 lagrange=38 inN=0 split=39191 UNRESOLVED=0 PROVED
+n=6 word=BTBT T=61159.218699999998 N=[1,0] boxes=794933 infeasible=89259 product=227990 gradient=77678 lagrange=2540 inN=0 split=397466 UNRESOLVED=0 PROVED
+n=6 word=BTTB T=61159.218699999998 N=[523962,524614] boxes=656781 infeasible=48463 product=107866 gradient=116223 lagrange=55012 inN=827 split=328390 UNRESOLVED=0 PROVED
